@@ -9,6 +9,8 @@ payload:
   - DOMAIN-SUFFIX,flowith.net
   ##- DOMAIN-SUFFIX,flowith.io
   - DOMAIN-REGEX,^flowith.*.app
+  # > for mobile connection app multigravity
+  - DOMAIN-SUFFIX,multigravity.app
 
   # > others
   - DOMAIN-SUFFIX,jsdelivr.net
