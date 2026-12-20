@@ -4,6 +4,7 @@ payload:
   - DOMAIN-SUFFIX,shopee.cn
   - DOMAIN-SUFFIX,moeyy.xyz
   - DOMAIN-KEYWORD,gh-proxy
+  - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,hf-mirror.com
   
   - DOMAIN-SUFFIX,flowith.net
