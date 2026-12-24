@@ -14,7 +14,9 @@ payload:
   - DOMAIN-SUFFIX,multigravity.app
 
   # > others
-  - DOMAIN-SUFFIX,jsdelivr.net
+  # 仅直连 testingcf.jsdelivr.net，避免 cdn.jsdelivr.net 国内直连超时
+  - DOMAIN,testingcf.jsdelivr.net
+  # - DOMAIN-SUFFIX,jsdelivr.net
   - DOMAIN-SUFFIX,parallels.com
   - DOMAIN-KEYWORD,parallel
   - DOMAIN-SUFFIX,gamer520.com

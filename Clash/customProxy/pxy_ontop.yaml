@@ -4,6 +4,6 @@ payload:
   - DOMAIN-SUFFIX,opendns.com
   - DOMAIN-SUFFIX,ipleak.net
   - DOMAIN-SUFFIX,ip-api.com
-  - DOMAIN,download.parallels.com
+  # - DOMAIN,download.parallels.com  # Parallels 已统一在 direct_ontop 中直连
  # - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,nloli.xyz
