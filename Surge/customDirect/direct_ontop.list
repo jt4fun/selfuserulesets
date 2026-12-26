@@ -5,7 +5,6 @@ DOMAIN-KEYWORD,gh-proxy
 DOMAIN-SUFFIX,ghproxy.net
 DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,flowith.net
-# DOMAIN-REGEX,^flowith.*.app (unsupported in Surge rule-set; supported in Egern YAML)
 DOMAIN-SUFFIX,multigravity.app
 DOMAIN,testingcf.jsdelivr.net
 DOMAIN-SUFFIX,parallels.com

@@ -34,5 +34,3 @@ domain_keyword_set:
   - geforce
   - gog
   - cdpred
-domain_regex_set:
-  - '^flowith.*.app'
