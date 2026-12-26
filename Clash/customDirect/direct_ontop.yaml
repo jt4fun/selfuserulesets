@@ -7,7 +7,7 @@ payload:
   - DOMAIN-SUFFIX,ghproxy.net
   - DOMAIN-SUFFIX,hf-mirror.com
   
-  - DOMAIN-SUFFIX,flowith.net
+  # - DOMAIN-SUFFIX,flowith.net
   ##- DOMAIN-SUFFIX,flowith.io
   # - DOMAIN-REGEX,^flowith.*.app
   # > for mobile connection app multigravity
