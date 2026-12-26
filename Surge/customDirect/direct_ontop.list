@@ -1,0 +1,34 @@
+# Auto-generated from Clash/customDirect/direct_ontop.yaml (Surge compatible .list)
+DOMAIN-SUFFIX,shopee.cn
+DOMAIN-SUFFIX,moeyy.xyz
+DOMAIN-KEYWORD,gh-proxy
+DOMAIN-SUFFIX,ghproxy.net
+DOMAIN-SUFFIX,hf-mirror.com
+DOMAIN-SUFFIX,flowith.net
+# DOMAIN-REGEX,^flowith.*.app (unsupported in Surge rule-set; supported in Egern YAML)
+DOMAIN-SUFFIX,multigravity.app
+DOMAIN,testingcf.jsdelivr.net
+DOMAIN-SUFFIX,parallels.com
+DOMAIN-KEYWORD,parallel
+DOMAIN-SUFFIX,gamer520.com
+DOMAIN-KEYWORD,tailscale
+DOMAIN-SUFFIX,blackmagicdesign.com
+DOMAIN-SUFFIX,ableton.com
+DOMAIN-SUFFIX,iwik.org
+DOMAIN-KEYWORD,yinfans
+DOMAIN-SUFFIX,yiso.fun
+DOMAIN-SUFFIX,beijicloud.top
+DOMAIN-SUFFIX,paoluz.link
+DOMAIN-SUFFIX,ug.link
+DOMAIN-SUFFIX,ugnas.com
+DOMAIN-SUFFIX,ugreengroup.com
+DOMAIN-SUFFIX,zte.home
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-KEYWORD,nvidia
+DOMAIN-KEYWORD,geforce
+DOMAIN-KEYWORD,gog
+DOMAIN-KEYWORD,cdpred
+DOMAIN-SUFFIX,cdprojektred.com
+DOMAIN-SUFFIX,darkreader.org
+DOMAIN-SUFFIX,kylotonn.com
+DOMAIN-SUFFIX,spyderrock.com

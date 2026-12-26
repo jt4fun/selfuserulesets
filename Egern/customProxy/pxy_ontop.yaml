@@ -1,0 +1,6 @@
+# Auto-generated from Clash/customProxy/pxy_ontop.yaml (Egern native rule-set YAML)
+domain_suffix_set:
+  - opendns.com
+  - ipleak.net
+  - ip-api.com
+  - nloli.xyz

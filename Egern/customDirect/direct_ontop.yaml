@@ -1,0 +1,38 @@
+# Auto-generated from Clash/customDirect/direct_ontop.yaml (Egern native rule-set YAML)
+domain_set:
+  - testingcf.jsdelivr.net
+domain_suffix_set:
+  - shopee.cn
+  - moeyy.xyz
+  - ghproxy.net
+  - hf-mirror.com
+  - flowith.net
+  - multigravity.app
+  - parallels.com
+  - gamer520.com
+  - blackmagicdesign.com
+  - ableton.com
+  - iwik.org
+  - yiso.fun
+  - beijicloud.top
+  - paoluz.link
+  - ug.link
+  - ugnas.com
+  - ugreengroup.com
+  - zte.home
+  - nvidia.com
+  - cdprojektred.com
+  - darkreader.org
+  - kylotonn.com
+  - spyderrock.com
+domain_keyword_set:
+  - gh-proxy
+  - parallel
+  - tailscale
+  - yinfans
+  - nvidia
+  - geforce
+  - gog
+  - cdpred
+domain_regex_set:
+  - '^flowith.*.app'
